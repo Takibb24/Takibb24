@@ -1,6 +1,6 @@
-👋 Hi, I'm Abdullah Al Takib
+ Hi, I'm Abdullah Al Takib
 
-🚀 Jr. AI/ML Engineer | LLM Applications | NLP | Computer Vision
+ Jr. AI/ML Engineer | LLM Applications | NLP | Computer Vision
 
 I'm an AI/ML Engineer passionate about building **intelligent, scalable, and practical AI solutions**. My interests include LLM-powered applications, RAG systems, AI agents, natural language processing, computer vision, and predictive analytics.
 
