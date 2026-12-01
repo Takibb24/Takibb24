@@ -13,7 +13,7 @@ I enjoy exploring emerging AI technologies, solving real-world problems, and con
 - **NLP & Data:** NLP, Pandas, NumPy, Data Processing
 - **Computer Vision:** OpenCV, EdgeFace, OCR, Face Recognition
 - **Backend & APIs:** Python, FastAPI, Flask, REST APIs
-- **Tools:** Git, GitHub, ChromaDB, FAISS
+- **Tools:** Git, GitHub, ChromaDB, FAISS, Huggingface
 
  🎯 What I'm Passionate About
 
